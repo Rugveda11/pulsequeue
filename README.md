@@ -123,3 +123,17 @@ flowchart TD
 - [ ] RAG + PGVector
 - [ ] Docker image and Kubernetes deployment
 - [ ] Reproducible benchmark report
+
+## Copyright & Usage
+
+© 2026 Rugveda Deshpande and Chinmay Paranjape. All rights reserved.
+
+PulseQueue is a collaborative software engineering project developed for learning, experimentation, and portfolio demonstration.
+
+The source code, architecture, documentation, and project materials are protected by copyright.
+
+No permission is granted to reproduce, redistribute, modify, or commercially use this project or substantial portions of its contents without prior written consent from the copyright holders.
+
+Viewing the repository for educational and evaluation purposes does not grant permission to reuse or redistribute its contents.
+
+For permission or collaboration enquiries, please contact the project contributors.
