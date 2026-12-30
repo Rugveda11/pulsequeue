@@ -5,7 +5,7 @@ import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import java.util.UUID;
-
+@CrossOrigin(origins = "https://sunny-cranachan-30221a.netlify.app")
 @RestController
 @RequestMapping("/api/v1/orders")
 public class OrderController {
