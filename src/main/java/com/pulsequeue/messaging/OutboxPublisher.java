@@ -6,7 +6,9 @@ import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.context.annotation.Profile;
 
+@Profile("!cloud")
 @Component
 public class OutboxPublisher {
     private final OutboxRepository repository;
