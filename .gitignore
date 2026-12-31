@@ -2,5 +2,6 @@ target/
 .idea/
 .vscode/
 *.iml
+!--environmental files-->
 .env
 .DS_Store
